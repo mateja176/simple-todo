@@ -21,7 +21,7 @@
     "@repo/validation": "workspace:^",
     "bcryptjs": "^3.0.3",
     "drizzle-orm": "^0.44.7",
-    "hono": "^4.10.6",
+    "hono": "^4.11.10",
     "jsonwebtoken": "^9.0.2",
     "postgres": "^3.4.7",
     "zod": "^3.0.0"
